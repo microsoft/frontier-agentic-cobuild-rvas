@@ -1,53 +1,60 @@
 {
-  "version": 2,
   "skills": {
     "azure-ai": {
-      "source": "microsoft/azure-skills",
-      "sourceType": "github",
+      "computedHash": "74d9f5d0a64afb50a777861a0045f0ba1521754ee8c4907b8ba3efad51f4906c",
       "skillPath": "skills/azure-ai/SKILL.md",
-      "computedHash": "74d9f5d0a64afb50a777861a0045f0ba1521754ee8c4907b8ba3efad51f4906c"
+      "source": "microsoft/azure-skills",
+      "sourceType": "github"
     },
     "azure-aigateway": {
-      "source": "microsoft/azure-skills",
-      "sourceType": "github",
+      "computedHash": "0b8c4bdd15a75cd17ec3137140853b70345f461a1f1ac359842b216385936daa",
       "skillPath": "skills/azure-aigateway/SKILL.md",
-      "computedHash": "0b8c4bdd15a75cd17ec3137140853b70345f461a1f1ac359842b216385936daa"
+      "source": "microsoft/azure-skills",
+      "sourceType": "github"
     },
     "diagram-design": {
-      "source": "cathrynlavery/diagram-design",
-      "sourceType": "github",
+      "computedHash": "d3efcf09fbf7fcaa92936eef653fd9594ff8a964b449579ad60053f0dba1f91c",
       "skillPath": "skills/diagram-design/SKILL.md",
-      "computedHash": "d3efcf09fbf7fcaa92936eef653fd9594ff8a964b449579ad60053f0dba1f91c"
+      "source": "cathrynlavery/diagram-design",
+      "sourceType": "github"
     },
     "excalidraw-diagram": {
-      "source": "coleam00/excalidraw-diagram-skill",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "SKILL.md",
-      "computedHash": ""
+      "source": "coleam00/excalidraw-diagram-skill",
+      "sourceType": "github"
     },
     "humanize-content": {
-      "source": "olivomarco/ai-dev-skills",
-      "sourceType": "github",
+      "computedHash": "410d65f7dfe9156f3a02c9019b68fefc490fc7aa9a2dc7e4cf468f8ed1df8e43",
       "skillPath": "skills/humanize-content/SKILL.md",
-      "computedHash": "410d65f7dfe9156f3a02c9019b68fefc490fc7aa9a2dc7e4cf468f8ed1df8e43"
+      "source": "olivomarco/ai-dev-skills",
+      "sourceType": "github"
+    },
+    "kiss": {
+      "commit": "1703587e9d2c796fe7cc216582e3c92788d08308",
+      "computedHash": "55b52796e07fb8c88d775f42b07c607ec49beb35c71ff62199004ef7ec320cc0",
+      "skillPath": "skills/kiss/SKILL.md",
+      "source": "olivomarco/ai-dev-skills",
+      "sourceType": "github"
     },
     "microsoft-foundry": {
-      "source": "microsoft/azure-skills",
-      "sourceType": "github",
+      "computedHash": "622764fab70fa78815b3f4aabe3b9b01038d2836ecb10e46d9519a35f762e97d",
       "skillPath": "skills/microsoft-foundry/SKILL.md",
-      "computedHash": "622764fab70fa78815b3f4aabe3b9b01038d2836ecb10e46d9519a35f762e97d"
+      "source": "microsoft/azure-skills",
+      "sourceType": "github"
     },
     "skill-creator": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
+      "computedHash": "2d7f889e6ae93c6c27d699856942c336b5b8644537496987d5571043d059b1dc",
       "skillPath": "skills/skill-creator/SKILL.md",
-      "computedHash": "2d7f889e6ae93c6c27d699856942c336b5b8644537496987d5571043d059b1dc"
+      "source": "anthropics/skills",
+      "sourceType": "github"
     },
     "writing-for-agents": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
+      "computedHash": "e79a2476b2417b228922453478d9505a6b9af19f3a412e560728ce62ed3555ca",
       "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
-      "computedHash": "e79a2476b2417b228922453478d9505a6b9af19f3a412e560728ce62ed3555ca"
+      "source": "mattpocock/skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

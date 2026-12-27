@@ -14,20 +14,16 @@ For each team, agree:
 
 - **The use case.** One user, one journey, one decision or task the app helps
   with. Small enough to build in an afternoon.
-- **The people.** Someone who knows the business process and can answer
-  questions, someone who will use the app, and an owner who can approve the
-  architecture.
 - **The data.** Synthetic data, or real data with written approval from its
   owner. Default to synthetic.
 - **The sandbox.** One Azure resource group per team, with permission to create
   Azure Container Apps and Microsoft Foundry resources, and a named person who
   approves what gets deployed.
-- **The tools.** GitHub Copilot with the model and plugin or skills listed in
-  [Start](start.html#set-up-your-workspace). See
-  [participant requirements](participant-requirements.html).
 
-If the business context is spread across several people, run a
-[discovery session](discovery-session.html) before the day.
+People, tools, and access are in the
+[participant requirements](participant-requirements.html). If the business
+context is spread across several people, run a
+[discovery session](discovery-session.html) first.
 
 ## Agenda
 
@@ -55,8 +51,7 @@ discovery or architecture.
 ## Rules for the room
 
 - **Synthetic data** unless the data owner approved real data in writing.
-- **The AI suggests; a named person decides.** If the app uses AI, its output
-  is a proposal that a person accepts or rejects.
+- **The AI suggests; a named person decides.**
 - **Agree before you build.** No implementation before the architecture is
   approved and the five questions are all yes.
 - **Deploy only to the team's sandbox**, after its owner approves the resource
@@ -64,19 +59,13 @@ discovery or architecture.
 
 ## Facilitating
 
-Open with the talk. Present it from the [Why page](why.html), or download the
-PDF there.
+Open with the talk on the [Why page](why.html), or download its PDF.
 
-During the morning, watch for teams that skim the creator's questions to get to
-code. Ask them to show you the swimlane and explain who does each step. If they
-can't, they aren't ready to confirm discovery.
-
-At each gate, ask who approved it. The answer should be a person in the room,
-not the agent.
-
-In the afternoon, the common failure is the agent making a decision the package
-didn't. When a team says "it decided to…", send them back to agree it and update
-the specification.
-
-At show and tell, ask each team what the diagrams or the prototype caught before
-the build. That's the evidence that the practice worked.
+- **Morning:** if a team skims the creator's questions to get to code, ask it to
+  explain the swimlane. If it can't, it isn't ready to confirm discovery.
+- **Every gate:** ask who approved it. The answer should be a person in the
+  room, not the agent.
+- **Afternoon:** when a team says "it decided to…", send them back to agree it
+  and update the specification.
+- **Show and tell:** ask what the diagrams or prototype caught before the
+  build. That's the evidence the practice worked.

@@ -57,20 +57,16 @@ its data yet, or wants to learn the flow first.</p>
 <ul>
 <li><strong>The use case.</strong> One user, one journey, one decision or task the app helps
 with. Small enough to build in an afternoon.</li>
-<li><strong>The people.</strong> Someone who knows the business process and can answer
-questions, someone who will use the app, and an owner who can approve the
-architecture.</li>
 <li><strong>The data.</strong> Synthetic data, or real data with written approval from its
 owner. Default to synthetic.</li>
 <li><strong>The sandbox.</strong> One Azure resource group per team, with permission to create
 Azure Container Apps and Microsoft Foundry resources, and a named person who
 approves what gets deployed.</li>
-<li><strong>The tools.</strong> GitHub Copilot with the model and plugin or skills listed in
-<a href="start.html#set-up-your-workspace">Start</a>. See
-<a href="participant-requirements.html">participant requirements</a>.</li>
 </ul>
-<p>If the business context is spread across several people, run a
-<a href="discovery-session.html">discovery session</a> before the day.</p>
+<p>People, tools, and access are in the
+<a href="participant-requirements.html">participant requirements</a>. If the business
+context is spread across several people, run a
+<a href="discovery-session.html">discovery session</a> first.</p>
 <h2 id="agenda">Agenda<a class="heading-link" href="#agenda" aria-label="Link to Agenda"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m10 13 4-4M8 16l-1 1a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m2 1 1-1a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0" /></svg></a></h2>
 <div class="guide-table" role="region" aria-label="Scrollable table" tabindex="0">
 <table>
@@ -181,26 +177,24 @@ discovery or architecture.</p>
 <h2 id="rules-for-the-room">Rules for the room<a class="heading-link" href="#rules-for-the-room" aria-label="Link to Rules for the room"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m10 13 4-4M8 16l-1 1a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m2 1 1-1a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0" /></svg></a></h2>
 <ul>
 <li><strong>Synthetic data</strong> unless the data owner approved real data in writing.</li>
-<li><strong>The AI suggests; a named person decides.</strong> If the app uses AI, its output
-is a proposal that a person accepts or rejects.</li>
+<li><strong>The AI suggests; a named person decides.</strong></li>
 <li><strong>Agree before you build.</strong> No implementation before the architecture is
 approved and the five questions are all yes.</li>
 <li><strong>Deploy only to the team&#39;s sandbox</strong>, after its owner approves the resource
 list.</li>
 </ul>
 <h2 id="facilitating">Facilitating<a class="heading-link" href="#facilitating" aria-label="Link to Facilitating"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m10 13 4-4M8 16l-1 1a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m2 1 1-1a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0" /></svg></a></h2>
-<p>Open with the talk. Present it from the <a href="why.html">Why page</a>, or download the
-PDF there.</p>
-<p>During the morning, watch for teams that skim the creator&#39;s questions to get to
-code. Ask them to show you the swimlane and explain who does each step. If they
-can&#39;t, they aren&#39;t ready to confirm discovery.</p>
-<p>At each gate, ask who approved it. The answer should be a person in the room,
-not the agent.</p>
-<p>In the afternoon, the common failure is the agent making a decision the package
-didn&#39;t. When a team says &quot;it decided to…&quot;, send them back to agree it and update
-the specification.</p>
-<p>At show and tell, ask each team what the diagrams or the prototype caught before
-the build. That&#39;s the evidence that the practice worked.</p>
+<p>Open with the talk on the <a href="why.html">Why page</a>, or download its PDF.</p>
+<ul>
+<li><strong>Morning:</strong> if a team skims the creator&#39;s questions to get to code, ask it to
+explain the swimlane. If it can&#39;t, it isn&#39;t ready to confirm discovery.</li>
+<li><strong>Every gate:</strong> ask who approved it. The answer should be a person in the
+room, not the agent.</li>
+<li><strong>Afternoon:</strong> when a team says &quot;it decided to…&quot;, send them back to agree it
+and update the specification.</li>
+<li><strong>Show and tell:</strong> ask what the diagrams or prototype caught before the
+build. That&#39;s the evidence the practice worked.</li>
+</ul>
 
       </article>
     </div>

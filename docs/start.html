@@ -54,11 +54,9 @@ records live if they&#39;re stored elsewhere. Bring:</p>
 <li>What must not change, including authorization.</li>
 <li>Deployment constraints, regression checks, and who owns rollback.</li>
 </ul>
-<p>Use synthetic inputs until you&#39;ve agreed access to customer data. Say how the
-application should behave when AI is unavailable or the evidence isn&#39;t enough.
-Missing documentation doesn&#39;t mean a control or service doesn&#39;t exist.</p>
-<p>Reuse what already works. Replace something only for a clear reason, with a
-migration plan that keeps it compatible.</p>
+<p>Use synthetic inputs until access to customer data is agreed. Missing
+documentation doesn&#39;t mean a control or service doesn&#39;t exist. Reuse what
+already works, and replace something only for a clear reason.</p>
 <h2 id="set-up-your-workspace">Set up your workspace<a class="heading-link" href="#set-up-your-workspace" aria-label="Link to Set up your workspace"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m10 13 4-4M8 16l-1 1a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m2 1 1-1a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0" /></svg></a></h2>
 <p>Run commands from your application directory unless a step says otherwise.
 If a command fails, read the error and check for partial files before retrying.</p>
@@ -168,8 +166,9 @@ dependency.</li>
 and renders each view as HTML beside it with <code>diagram-design</code>. Open the HTML files
 in a browser from either host. In VS Code 1.109 or later, enable the <strong>Render
 Mermaid Diagram</strong> chat tool to see the diagrams inline as well.
-Correct anything that looks wrong. Changing a diagram changes the record. The confirmed scenarios become acceptance criteria in the specification
-and clickable paths in the optional prototype.</p>
+Correct anything that looks wrong; changing a diagram changes the record. The
+confirmed scenarios become acceptance criteria in the specification and
+clickable paths in the optional prototype.</p>
 <style>
     .intro-diagram { container-type: inline-size; margin: 32px 0; max-width: 100%; min-width: 0; color: #47494e; font-family: "Inter", "Segoe UI", sans-serif; }
     .intro-diagram .diagram-container { width: 100%; }
@@ -322,8 +321,8 @@ the same session. If you say yes, it uses the bundled <code>wireframer</code> sk
 illustrate the confirmed journey under <code>docs/architecture/prototype/</code>, with
 synthetic data and simulated actions. If you say no, the architecture package
 remains complete.</p>
-<p>The prototype isn&#39;t a production implementation and doesn&#39;t connect to live
-systems. Review it with the architecture package.</p>
+<p>The prototype isn&#39;t a production implementation. Review it with the
+architecture package.</p>
 <p><strong>Approval ends this workflow.</strong> The approval and the prototype do not authorize
 delivery. Nothing is built or provisioned until you start the next step.</p>
 <h2 id="next-the-task-plan">Next: the task plan<a class="heading-link" href="#next-the-task-plan" aria-label="Link to Next: the task plan"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m10 13 4-4M8 16l-1 1a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m2 1 1-1a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0" /></svg></a></h2>

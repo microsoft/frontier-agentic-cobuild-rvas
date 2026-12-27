@@ -1,17 +1,11 @@
-## Collect discovery evidence
+## Before the call
 
 Use this session when the idea is spread across several people or documents.
-Get approval for recording, transcription, storage, and AI processing before
-the call.
+It captures the outcome, first journey, decisions, and open questions. A
+recording isn't an approval.
 
-Capture the intended outcome, the first journey, decisions, and open questions.
-A recording isn't an approval. Review the
-[participant requirements](participant-requirements.html) and keep the
-specialists you need within reach.
-
-## Prepare the call
-
-Before recording starts:
+Before recording starts, get approval for recording, transcription, storage, and
+AI processing. Then:
 
 - say why you're recording and how the transcript will be used;
 - agree who can access the files, where they're stored, and when they're deleted;
@@ -19,7 +13,8 @@ Before recording starts:
 - open the repository, diagrams, process records, and sample inputs.
 
 If the customer can't approve recording or AI processing, take notes. The
-questions are the same.
+questions are the same. Have the [participant requirements](participant-requirements.html)
+in hand and the specialists you need within reach.
 
 ## Guide the discussion
 
@@ -128,11 +123,9 @@ assumptions, and open questions apart, and note where each statement came from.
 # Discovery brief
 
 ## Session
-- Customer:
-- Date:
+- Customer, date, facilitator:
 - Participants and roles:
 - Recording or transcript location:
-- Facilitator:
 
 ## Intended outcome
 
@@ -151,9 +144,7 @@ assumptions, and open questions apart, and note where each statement came from.
 
 ## Identity, security, and data rules
 
-## Experience and operating expectations
-
-## Existing application and delivery constraints
+## Experience, operations, and delivery constraints
 
 ## Success evidence
 
@@ -166,67 +157,47 @@ assumptions, and open questions apart, and note where each statement came from.
 | --- | --- | --- | --- |
 
 ## Source references
-| Statement or decision | Source | Timestamp or section |
-| --- | --- | --- |
 ```
 
-Leave gaps empty so Azure Solution Architect asks about them. Don't fill them with guesses.
+Leave gaps empty so Azure Solution Architect asks about them.
 
-## Create the brief with WorkIQ
+## Create the brief
 
-Use WorkIQ if the signed-in user can open the meeting in the customer's
-Microsoft 365 environment. Tenant policy and permissions decide whether that works.
-
-Provide the brief template above and identify the meeting:
+Attach the approved transcript, or use WorkIQ if the signed-in user can open the
+meeting in the customer's Microsoft 365 environment (tenant policy decides).
+Give it the template above:
 
 ```text
-Find the customer discovery meeting titled [meeting title] held on [date].
-Using only content available from that meeting, fill in the supplied discovery
-brief template, including owners for open questions.
+Using only [the attached transcript and customer documents | the customer
+discovery meeting titled [meeting title] held on [date]], prepare
+@docs/discovery/discovery-brief.md from the supplied template, including owners
+for open questions.
 
-Keep confirmed statements separate from inference. Include timestamps or source
-references where available. Do not invent missing details or treat the meeting
-as architecture approval.
+Separate confirmed statements, assumptions, and open questions. Preserve
+conflicting statements instead of choosing one silently. Add timestamps or
+speaker references where available. Do not invent missing details, propose an
+architecture, or treat the source as approval.
 ```
 
-Check the result against the meeting, then save the corrected brief as
-`docs/discovery/discovery-brief.md` if policy allows.
-
-## Create the brief from a transcript
-
-If WorkIQ isn't available, attach the approved transcript and the brief template
-above:
-
-```text
-Read the attached customer discovery transcript and prepare
-@docs/discovery/discovery-brief.md using the supplied discovery brief template.
-
-Use only the transcript and attached customer documents as evidence. Separate
-confirmed statements, assumptions, and open questions. Preserve conflicting
-statements instead of choosing one silently. Add timestamps or speaker references
-where available. Do not propose an architecture yet and do not treat the
-transcript as customer approval.
-```
-
-Remove anything off-topic or restricted. Leave the original transcript where
-it's approved to live.
+Check the result against the source, remove anything off-topic or restricted,
+and save the corrected brief if policy allows. Leave the original transcript
+where it's approved to live.
 
 ## Start Azure Solution Architect
 
 Have the customer or product owner review the brief, and leave unresolved points
-open. Then open the customer's application repository and give the brief to Azure
-Solution Architect:
+open. Then open the application repository and give the brief to Azure Solution
+Architect:
 
 ```text
 /agentic-cobuild:azure-solution-architect Use @docs/discovery/discovery-brief.md as discovery evidence
 for the application we want to design. Inspect this repository and preserve its
 existing constraints.
 
-Treat confirmed facts, assumptions, and open questions differently. Ask about
-anything needed to complete discovery. Do not treat the transcript or brief as
-requirements approval. Present the shared-understanding record and wait for
-explicit customer confirmation before architecture work begins.
+Treat confirmed facts, assumptions, and open questions differently, and ask
+about anything needed to complete discovery. Present the shared-understanding
+record and wait for explicit customer confirmation before architecture work
+begins.
 ```
 
-The brief doesn't replace discovery confirmation, architecture review, or
-package approval.
+The brief doesn't replace discovery confirmation or architecture approval.

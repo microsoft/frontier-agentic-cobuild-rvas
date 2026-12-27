@@ -21,12 +21,9 @@ records live if they're stored elsewhere. Bring:
 - What must not change, including authorization.
 - Deployment constraints, regression checks, and who owns rollback.
 
-Use synthetic inputs until you've agreed access to customer data. Say how the
-application should behave when AI is unavailable or the evidence isn't enough.
-Missing documentation doesn't mean a control or service doesn't exist.
-
-Reuse what already works. Replace something only for a clear reason, with a
-migration plan that keeps it compatible.
+Use synthetic inputs until access to customer data is agreed. Missing
+documentation doesn't mean a control or service doesn't exist. Reuse what
+already works, and replace something only for a clear reason.
 
 ## Set up your workspace
 
@@ -185,8 +182,9 @@ It saves the Mermaid source in `docs/architecture/visuals/shared-understanding.m
 and renders each view as HTML beside it with `diagram-design`. Open the HTML files
 in a browser from either host. In VS Code 1.109 or later, enable the **Render
 Mermaid Diagram** chat tool to see the diagrams inline as well.
-Correct anything that looks wrong. Changing a diagram changes the record. The confirmed scenarios become acceptance criteria in the specification
-and clickable paths in the optional prototype.
+Correct anything that looks wrong; changing a diagram changes the record. The
+confirmed scenarios become acceptance criteria in the specification and
+clickable paths in the optional prototype.
 
 <!-- diagram: approval-handoff -->
 
@@ -204,8 +202,8 @@ illustrate the confirmed journey under `docs/architecture/prototype/`, with
 synthetic data and simulated actions. If you say no, the architecture package
 remains complete.
 
-The prototype isn't a production implementation and doesn't connect to live
-systems. Review it with the architecture package.
+The prototype isn't a production implementation. Review it with the
+architecture package.
 
 **Approval ends this workflow.** The approval and the prototype do not authorize
 delivery. Nothing is built or provisioned until you start the next step.
